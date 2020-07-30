@@ -6,7 +6,7 @@ The Citizen Center is an open-source platform in development by [Humanity Forwar
 
 # About us
 
-We're a team of Americans who connected over [this Tweet](https://twitter.com/AndrewYang/status/1262012732402028547), began [a Discord](https://discord.com/invite/n74rXDV) and decided to open source the creation of Citizen Center.
+We're a team of Americans who connected over [this Tweet](https://twitter.com/AndrewYang/status/1262012732402028547), began [a Discord](https://discord.com/invite/n74rXDV) and decided to open source the creation of [Citizen Center](https://github.com/Citizenship-Portal/Citizen-Center).
 
 # Our values
 
