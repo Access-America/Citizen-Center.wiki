@@ -1,6 +1,6 @@
 # Citizen Center
 
-Welcome to a world where democracy is digital. With Andrew Yang and Humanity Forward's leadership, a group of Americans have come together to build a Citizen Center. Imagine being able to register to vote, apply for and receive government benefits and be informed of a congressional candidate's voting record all in one place. Imagine being able to do that without telling the government everything about yourself. Welcome to the world of decentralized identity. Our goal is to make engaging in democracy secure and more simple than ever for all Americans.
+Welcome to a world where democracy is digital. With Andrew Yang and Humanity Forward's leadership, a group of Americans have come together to build a Citizen Center. Imagine being able to register to vote, apply for and receive government benefits and be informed of a congressional candidate's voting record all in one place. Imagine being able to do that without telling the government everything about yourself. Welcome to the world of decentralized identity. Our goal is to make engaging in democracy secure and simpler than ever for all Americans.
 
 [Read more about the project & how to contribute](https://github.com/Citizenship-Portal/Citizen-Center)
 
@@ -21,4 +21,4 @@ We're a team of Americans who connected over [this Tweet](https://twitter.com/An
 2. Respect privacy
 3. Experiment with new ways of thinking about old things
 4. Remember not to reinvent the wheel
-5. Don't forget to have fun
+5. Do not forget to have fun
