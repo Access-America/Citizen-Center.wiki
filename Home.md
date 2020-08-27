@@ -12,7 +12,7 @@ Welcome to a world where democracy is digital. With Andrew Yang and Humanity For
 
 # About us
 
-We're a team of Americans who connected over [this Tweet](https://twitter.com/AndrewYang/status/1262012732402028547), began [a Discord](https://discord.com/invite/n74rXDV) and decided to open source the creation of [Citizen Center](https://github.com/Citizenship-Portal/Citizen-Center) with the support of [Andrew Yang](https://en.wikipedia.org/wiki/Andrew_Yang) and [Humanity Forward](https://movehumanityforward.com/).
+We're a team of Americans who connected over [this Tweet](https://twitter.com/AndrewYang/status/1262012732402028547), began [a Discord](https://discord.com/invite/n74rXDV) and decided to open source the creation of [Citizen Center](https://github.com/Access-America/Citizen-Center) with the support of [Andrew Yang](https://en.wikipedia.org/wiki/Andrew_Yang) and [Humanity Forward](https://movehumanityforward.com/).
 
 # Our values
 
